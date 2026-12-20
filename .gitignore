@@ -1,0 +1,13 @@
+# Vivado / xsim output
+build/
+.Xil/
+xsim.dir/
+*.log
+*.jou
+*.str
+*.pb
+*.wdb
+
+# Editor / tool state
+.vscode/
+.micropico

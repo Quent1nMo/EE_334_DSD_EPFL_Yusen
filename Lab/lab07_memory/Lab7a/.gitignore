@@ -1,0 +1,12 @@
+# handout/Lab7a is the student tree for Lab 7a, maintained by hand alongside
+# sol/lab7a. Keep the two in step: everything the handout leaves as a TODO is
+# written out in the solution, and nothing else should differ.
+#
+# Same rule as the solutions: what Vivado and img2mem.py write is not tracked.
+*/build/
+*/data/
+*/.Xil/
+*.log
+*.jou
+*.str
+*.pb
